@@ -1,9 +1,27 @@
-export default function Home() {
+import ContactSection from "@/components/ContactSection";
+import EducationSection from "@/components/EducationSection";
+import Footer from "@/components/Footer";
+import GradientBackground from "@/components/GradientBackground";
+import HeroSection from "@/components/HeroSection";
+import MatrixBackground from "@/components/MatrixBackground";
+import Navbar from "@/components/Navbar";
+import ProjectsSection from "@/components/ProjectSection";
+import SkillsSection from "@/components/SkillsSection";
+
+export default () => {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        Ganpat
+    <div className="min-h-dvh bg-zinc-950 text-zinc-100 relative overflow-hidden">
+      <GradientBackground />
+      <MatrixBackground />
+      <Navbar />
+      <main className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl relative z-10">
+        <HeroSection />
+        <ProjectsSection />
+        <SkillsSection />
+        <EducationSection />
+        <ContactSection />
       </main>
+      <Footer />
     </div>
   );
 }
