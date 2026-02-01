@@ -8,7 +8,7 @@ import Navbar from "@/components/Navbar";
 import ProjectsSection from "@/components/ProjectSection";
 import SkillsSection from "@/components/SkillsSection";
 
-export default () => {
+const Page = () => {
   return (
     <div className="min-h-dvh bg-zinc-950 text-zinc-100 relative overflow-hidden">
       <GradientBackground />
@@ -25,3 +25,5 @@ export default () => {
     </div>
   );
 }
+
+export default Page();
