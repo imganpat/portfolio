@@ -26,25 +26,25 @@ export default function HeroSection() {
       tl.fromTo(
         headingRef.current,
         { opacity: 0, y: 30 },
-        { opacity: 1, y: 0, duration: 0.8 }
+        { opacity: 1, y: 0, duration: 0.8 },
       )
         .fromTo(
           subHeadingRef.current,
           { opacity: 0, y: 20 },
           { opacity: 1, y: 0, duration: 0.8 },
-          "-=0.4"
+          "-=0.4",
         )
         .fromTo(
           descriptionRef.current,
           { opacity: 0, y: 20 },
           { opacity: 1, y: 0, duration: 0.8 },
-          "-=0.4"
+          "-=0.4",
         )
         .fromTo(
           buttonsRef.current,
           { opacity: 0, y: 20 },
           { opacity: 1, y: 0, duration: 0.8 },
-          "-=0.4"
+          "-=0.4",
         );
     }
   }, []);
@@ -73,15 +73,17 @@ export default function HeroSection() {
         <div className="absolute top-40 left-20 w-32 h-32 bg-gradient-radial from-green-400/10 to-transparent rounded-full blur-2xl -z-10 animate-pulse-slow animation-delay-1000" />
 
         {/* Binary code decoration */}
-        <div className="absolute top-0 right-0 text-[8px] font-mono text-green-500/10 whitespace-nowrap pointer-events-none">
-          {Array.from({ length: 20 }).map((_, i) => (
-            <div key={i} className="leading-tight">
-              {Array.from({ length: 40 }).map((_, j) => (
-                <span key={j}>{Math.round(Math.random())}</span>
-              ))}
-            </div>
-          ))}
-        </div>
+        {mounted && (
+          <div className="absolute top-0 right-0 text-[8px] font-mono text-green-500/10 whitespace-nowrap pointer-events-none">
+            {Array.from({ length: 20 }).map((_, i) => (
+              <div key={i} className="leading-tight">
+                {Array.from({ length: 40 }).map((_, j) => (
+                  <span key={j}>{Math.round(Math.random())}</span>
+                ))}
+              </div>
+            ))}
+          </div>
+        )}
 
         {/* Glow behind text */}
         <div className="absolute top-1/2 left-0 w-full h-40 bg-gradient-radial from-green-500/5 to-transparent rounded-full blur-3xl -z-10 transform -translate-y-1/2" />
