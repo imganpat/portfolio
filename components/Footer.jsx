@@ -43,6 +43,7 @@ export default function Footer() {
               <Link
                 key={name}
                 href={href}
+                target="_blank"
                 className="text-zinc-400 hover:text-green-500 transition-colors"
               >
                 <Icon className="h-5 w-5" />

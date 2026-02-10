@@ -21,6 +21,7 @@ import {
 } from "@/components/ui/card";
 
 import emailjs from "emailjs-com";
+import Link from "next/link";
 
 const serviceId = process.env.NEXT_PUBLIC_SERVICE_ID;
 const templateId = process.env.NEXT_PUBLIC_TEMPLATE_ID;
@@ -95,7 +96,7 @@ export default function ContactSection() {
                       />
                     </div>
                     <div className="space-y-2">
-                      <label htmlFor="email" className="text-sm text-zinc-400">
+                      <label htmlFor="email" className="tex t-sm text-zinc-400">
                         Your Email
                       </label>
                       <Input
@@ -165,7 +166,7 @@ export default function ContactSection() {
                   </div>
                   <div className="ml-3">
                     <h4 className="text-zinc-200 font-medium">Email</h4>
-                    <p className="text-zinc-400">ganpat@example.com</p>
+                    <p className="text-zinc-400">coolganpat41@gmail.com</p>
                   </div>
                 </div>
 
@@ -184,30 +185,26 @@ export default function ContactSection() {
                     Social Profiles
                   </h4>
                   <div className="flex space-x-3">
+                    <Link href="https://github.com/imganpat" target="_blank">
+                      <Button
+                        variant="outline"
+                        size="icon"
+                        className="rounded-full border-zinc-700 text-zinc-400 hover:text-green-500 hover:border-green-500 bg-transparent hover:bg-zinc-800"
+                      >
+                        <Github className="h-5 w-5" />
+                        <span className="sr-only">GitHub</span>
+                      </Button>
+                    </Link>
+                    <Link href="https://linkedin.com/in/imganpat" target="_blank">
                     <Button
                       variant="outline"
                       size="icon"
                       className="rounded-full border-zinc-700 text-zinc-400 hover:text-green-500 hover:border-green-500 bg-transparent hover:bg-zinc-800"
-                    >
-                      <Github className="h-5 w-5" />
-                      <span className="sr-only">GitHub</span>
-                    </Button>
-                    <Button
-                      variant="outline"
-                      size="icon"
-                      className="rounded-full border-zinc-700 text-zinc-400 hover:text-green-500 hover:border-green-500 bg-transparent hover:bg-zinc-800"
-                    >
+                      >
                       <Linkedin className="h-5 w-5" />
                       <span className="sr-only">LinkedIn</span>
                     </Button>
-                    <Button
-                      variant="outline"
-                      size="icon"
-                      className="rounded-full border-zinc-700 text-zinc-400 hover:text-green-500 hover:border-green-500 bg-transparent hover:bg-zinc-800"
-                    >
-                      <Twitter className="h-5 w-5" />
-                      <span className="sr-only">Twitter</span>
-                    </Button>
+                      </Link>
                   </div>
                 </div>
               </CardContent>
